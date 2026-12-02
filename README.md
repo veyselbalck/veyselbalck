@@ -9,7 +9,7 @@ Welcome to my GitHub portfolio! Here, you can explore my academic, internship, t
 
 ## 🛍️ Professional Experience
 
-### E-Commerce Manager — Dedeağa Danışmanlık
+### Software Developer & E-Commerce Specialist — Dedeaga Sarlu
 **YeniBazaar Project**
 
 - Managed day-to-day e-commerce platform operations.
@@ -118,7 +118,7 @@ Teknoloji firmalarını bulan, alan adlarını (MX) doğrulayan ve CV ekli iş b
 
 ## 🛍️ Profesyonel Deneyim
 
-### E-Ticaret Yöneticisi — Dedeağa Danışmanlık
+### Yazılım Geliştirici ve E-Ticaret Uzmanı — Dedeağa Danışmanlık
 **YeniBazaar Projesi**
 
 - E-ticaret platformundaki günlük operasyonları yönettim.
