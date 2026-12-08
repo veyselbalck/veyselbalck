@@ -2,7 +2,8 @@
 
 Welcome to my GitHub portfolio! Here, you can explore my self-learning, academic, internship, thesis, web, automation, testing, e-commerce, and personal projects. All repositories are carefully organized by category for easy browsing.
 
----
+<details open>
+<summary><b>🇬🇧 English</b></summary>
 
 ## 💼 CV / Portfolio
 - [My CV (Website)](https://veyselbalck.github.io/Cv)
@@ -111,10 +112,10 @@ A small wallet API (Django REST + PostgreSQL), run the way production infrastruc
 
 > 📄 [Click here to see all my repositories](https://github.com/veyselbalck?tab=repositories)
 
+</details>
 
----
-
-# 👋 Merhaba, ben Veysel Balçık
+<details>
+<summary><b>🇹🇷 Türkçe</b> (okumak için tıklayın)</summary>
 
 GitHub portföyüme hoş geldiniz! Burada kendi kendime öğrenme, akademik, staj, bitirme tezi, web, otomasyon, test, e-ticaret ve kişisel projelerimi keşfedebilirsiniz. Tüm repolar kategorilere göre düzenlenmiştir, kolayca gezebilirsiniz.
 
@@ -235,3 +236,5 @@ Teknoloji firmalarını bulan, alan adlarını (MX) doğrulayan ve CV ekli iş b
 ---
 
 > 📄 [Tüm repolarımı görmek için tıklayın](https://github.com/veyselbalck?tab=repositories)
+
+</details>
