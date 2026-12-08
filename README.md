@@ -1,11 +1,29 @@
 # 👋 Hi, I'm Veysel Balçık
 
-Welcome to my GitHub portfolio! Here, you can explore my academic, internship, thesis, web, automation, testing, e-commerce, and personal projects. All repositories are carefully organized by category for easy browsing.
+Welcome to my GitHub portfolio! Here, you can explore my self-learning, academic, internship, thesis, web, automation, testing, e-commerce, and personal projects. All repositories are carefully organized by category for easy browsing.
 
 ---
 
 ## 💼 CV / Portfolio
 - [My CV (Website)](https://veyselbalck.github.io/Cv)
+
+---
+
+## 🚀 Self-Learning Projects
+_Hands-on projects I build to learn a target role end to end._
+
+### System & Cloud Engineering — [minicuzdan](https://github.com/veyselbalck/minicuzdan)
+A small wallet API (Django REST + PostgreSQL), run the way production infrastructure is run:
+
+- **Linux & automation:** Ubuntu and Rocky Linux servers on Hyper-V, hardened SSH and firewall, managed by a single idempotent Ansible playbook.
+- **CI/CD & GitOps:** GitHub Actions tests and builds the image; Argo CD deploys it to Kubernetes with zero-downtime rolling updates and cert-manager TLS.
+- **Monitoring & alerting:** Prometheus and Grafana, with Alertmanager alerts sent to Telegram.
+- **Backup & recovery:** nightly verified `pg_dump`, off-site copies on AWS S3 with a least-privilege upload user, tested restores.
+- **Failure drills:** a database outage and a broken release, each with a written incident report.
+
+`Linux` · `Ansible` · `Docker` · `Kubernetes` · `Argo CD` · `GitHub Actions` · `Prometheus` · `Grafana` · `AWS S3`
+
+---
 
 ## 🛍️ Professional Experience
 
@@ -98,12 +116,28 @@ Welcome to my GitHub portfolio! Here, you can explore my academic, internship, t
 
 # 👋 Merhaba, ben Veysel Balçık
 
-GitHub portföyüme hoş geldiniz! Burada akademik, staj, bitirme tezi, web, otomasyon, test, e-ticaret ve kişisel projelerimi keşfedebilirsiniz. Tüm repolar kategorilere göre düzenlenmiştir, kolayca gezebilirsiniz.
+GitHub portföyüme hoş geldiniz! Burada kendi kendime öğrenme, akademik, staj, bitirme tezi, web, otomasyon, test, e-ticaret ve kişisel projelerimi keşfedebilirsiniz. Tüm repolar kategorilere göre düzenlenmiştir, kolayca gezebilirsiniz.
 
 ---
 
 ## 💼 CV / Portföy
 - [CV'm (Web Sitesi)](https://veyselbalck.github.io/Cv)
+
+---
+
+## 🚀 Kendi Kendime Öğrenme Projeleri
+_Hedeflediğim bir rolü uçtan uca, uygulayarak öğrenmek için yaptığım projeler._
+
+### Sistem ve Bulut Mühendisliği — [minicuzdan](https://github.com/veyselbalck/minicuzdan)
+Küçük bir cüzdan API'si (Django REST + PostgreSQL); gerçek bir üretim altyapısı nasıl işletiliyorsa öyle çalıştırıldı:
+
+- **Linux ve otomasyon:** Hyper-V üzerinde Ubuntu ve Rocky Linux sunucular, sıkılaştırılmış SSH ve güvenlik duvarı; hepsi tek ve idempotent bir Ansible playbook'u ile yönetiliyor.
+- **CI/CD ve GitOps:** GitHub Actions testleri çalıştırıp imajı üretiyor; Argo CD bu imajı Kubernetes'e kesintisiz (rolling update) dağıtıyor, TLS sertifikaları cert-manager ile.
+- **İzleme ve uyarı:** Prometheus ve Grafana; Alertmanager uyarıları Telegram'a gidiyor.
+- **Yedekleme ve geri dönüş:** her gece doğrulanan `pg_dump`, en az yetkili kullanıcıyla AWS S3'e sunucu dışı kopya, test edilmiş geri yükleme.
+- **Arıza tatbikatları:** veritabanı kesintisi ve hatalı sürüm; her biri için yazılı olay raporu.
+
+`Linux` · `Ansible` · `Docker` · `Kubernetes` · `Argo CD` · `GitHub Actions` · `Prometheus` · `Grafana` · `AWS S3`
 
 ---
 
